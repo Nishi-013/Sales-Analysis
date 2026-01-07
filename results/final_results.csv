@@ -1,0 +1,4 @@
+Model,RMSE,MAE,Time (s)
+User-User CF (UUCF),0.6717,0.4168,0.32
+SVD (Matrix Factorization),0.6114,0.4555,0.03
+Hybrid (70% UUCF + 30% SVD),0.5635,0.3221,0.29
